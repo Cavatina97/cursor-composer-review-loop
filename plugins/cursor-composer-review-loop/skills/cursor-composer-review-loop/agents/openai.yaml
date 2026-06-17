@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cursor Composer Review Loop"
+  short_description: "Use Cursor Composer 2.5, then review diffs."
+  default_prompt: "Use local Cursor Agent CLI with Composer 2.5 as the implementation executor. Give Cursor a long timeout, retry once if needed, review actual diffs, reject flawed attempts, run validation, and only accept passing work."

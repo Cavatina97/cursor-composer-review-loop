@@ -1,0 +1,21 @@
+{
+  "name": "cursor-composer-review-loop",
+  "version": "0.1.0",
+  "description": "Delegate implementation to Cursor Composer 2.5 while Codex plans, reviews diffs, retries, and validates.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cursor Composer Review Loop",
+    "shortDescription": "Use Cursor Composer 2.5, then review diffs.",
+    "longDescription": "A small Codex workflow plugin that sends implementation work to the local Cursor Agent CLI using Composer 2.5, waits patiently, retries once if needed, then has Codex inspect the real diff and run final validation before accepting the result.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "workflow",
+      "local-cli"
+    ],
+    "defaultPrompt": "Use Cursor Composer 2.5 for implementation, then review the diff and validate."
+  }
+}
