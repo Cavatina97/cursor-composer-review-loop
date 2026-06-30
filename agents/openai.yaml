@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cursor Composer Review Loop"
+  short_description: "Use Cursor Composer with plan handoff, Q&A, and diff review."
+  default_prompt: "Use local Cursor Agent CLI as the implementation executor. For complex tasks, write a handoff file with the plan and acceptance criteria, dispatch it to Cursor, answer Cursor's blocking questions when possible, review actual diffs, reject flawed attempts, run validation, and only accept passing work."
